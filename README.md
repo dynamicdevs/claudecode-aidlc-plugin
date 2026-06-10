@@ -88,6 +88,15 @@ npx claudecode-aidlc setup --no-rules        # skip installing the rule bundle
 Rules are always installed at the project level (in `./.aidlc/`), even with
 `--global`, because they live alongside `aidlc-docs/` for each project.
 
+### Pin it as a project dependency (optional)
+
+If you'd rather lock the version in your repo instead of using `@latest`:
+
+```bash
+npm install -D claudecode-aidlc      # or: pnpm add -D claudecode-aidlc
+npx claudecode-aidlc setup
+```
+
 ## Updating
 
 To pull the latest upstream rules, delete `.aidlc/aidlc-rules/` and re-run
@@ -109,6 +118,11 @@ plugin and points `commands` at `./commands`, which Claude Code auto-discovers.
 `.claude-plugin/marketplace.json` lets users add it as a single-plugin
 marketplace. There are no runtime hooks today — all behavior is delivered
 through the slash commands and the rule bundle installed by `setup`.
+
+## Author
+
+Built by **Jonathan González** at [Dynamic Devs](https://www.dynamicdevs.io) —
+jgonzalez@dynamicdevs.io.
 
 ## Maintainer notes
 

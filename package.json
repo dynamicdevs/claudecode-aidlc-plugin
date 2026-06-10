@@ -2,7 +2,7 @@
   "name": "claudecode-aidlc",
   "version": "0.1.0",
   "description": "Claude Code plugin that adds AWS AI-DLC slash commands and installs the awslabs AI-DLC rule bundle",
-  "author": "Dynamic Devs <hello@dynamicdevs.io> (https://www.dynamicdevs.io)",
+  "author": "Jonathan González <jgonzalez@dynamicdevs.io> (https://www.dynamicdevs.io)",
   "homepage": "https://github.com/dynamicdevs/claudecode-aidlc-plugin#readme",
   "repository": {
     "type": "git",
