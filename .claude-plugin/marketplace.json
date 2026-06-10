@@ -1,0 +1,23 @@
+{
+  "name": "dynamicdevs-aidlc",
+  "description": "Dynamic Devs marketplace hosting the AWS AI-DLC workflow plugin for Claude Code.",
+  "owner": {
+    "name": "Dynamic Devs",
+    "email": "hello@dynamicdevs.io"
+  },
+  "plugins": [
+    {
+      "name": "aidlc",
+      "source": ".",
+      "description": "AWS AI-DLC adaptive workflow as Claude Code slash commands, plus the awslabs AI-DLC rule bundle installer.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dynamic Devs"
+      },
+      "homepage": "https://github.com/dynamicdevs/claudecode-aidlc-plugin#readme",
+      "repository": "https://github.com/dynamicdevs/claudecode-aidlc-plugin",
+      "license": "MIT",
+      "keywords": ["aidlc", "ai-dlc", "aws", "workflow"]
+    }
+  ]
+}

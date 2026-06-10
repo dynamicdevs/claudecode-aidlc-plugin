@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [0.1.0] - 2026-06-10
+
+### Added
+
+- Initial release for **Claude Code**, adapted from the OpenCode AI-DLC plugin.
+- Nine AI-DLC slash commands (`/aidlc`, `/aidlc-analyze`, `/aidlc-plan`,
+  `/aidlc-build`, `/aidlc-test`, `/aidlc-status`, `/aidlc-resume`,
+  `/aidlc-refine`, `/aidlc-reflect`), shipped as Claude Code commands and
+  auto-discovered from the plugin manifest at `.claude-plugin/plugin.json`.
+- Claude Code plugin manifest and a `.claude-plugin/marketplace.json` so the
+  plugin can be installed via `/plugin marketplace add` + `/plugin install`.
+- `setup` command that installs the awslabs AI-DLC rule bundle into
+  `.aidlc/aidlc-rules/`, with `--copy-commands`, `--global`, `--force`, and
+  `--no-rules` flags.
+
+[0.1.0]: https://github.com/dynamicdevs/claudecode-aidlc-plugin/releases/tag/v0.1.0
