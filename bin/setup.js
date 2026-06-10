@@ -140,7 +140,7 @@ async function main() {
   if (opts.copyCommands) {
     const commandsDest = opts.global
       ? path.join(os.homedir(), ".claude", "commands")
-      : path.join(process.cwd(), ".claude", "commands");
+      : path.join(process.cwd(), ".claude", "commands", "aidlc");
     installCommands(commandsDest, opts.force);
   }
 
