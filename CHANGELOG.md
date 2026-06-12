@@ -5,6 +5,15 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.0] - 2026-06-12
+
+### Changed
+
+- **Command names** — Renamed slash commands for a more coherent Claude Code
+  experience. The `aidlc-` prefix is dropped (`/aidlc-analyze` → `/analyze`,
+  `/aidlc-build` → `/build`, and so on), and the default `/aidlc` entry point
+  is now `/start`.
+
 ## [0.2.0] - 2026-06-10
 
 ### Changed
@@ -28,5 +37,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `.aidlc/aidlc-rules/`, with `--copy-commands`, `--global`, `--force`, and
   `--no-rules` flags.
 
+[0.3.0]: https://github.com/dynamicdevs/claudecode-aidlc-plugin/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/dynamicdevs/claudecode-aidlc-plugin/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/dynamicdevs/claudecode-aidlc-plugin/releases/tag/v0.1.0
