@@ -14,15 +14,15 @@ Nine slash commands wrapping the AI-DLC adaptive workflow:
 
 | Command          | Purpose                                                       |
 | ---------------- | ------------------------------------------------------------ |
-| `/aidlc`         | Start the AI-DLC workflow on a new intent                    |
-| `/aidlc-analyze` | Reverse-engineer an existing codebase (brownfield)           |
-| `/aidlc-plan`    | Generate or refresh the execution plan for approval          |
-| `/aidlc-build`   | Run the Construction phase (per-unit design + code gen)      |
-| `/aidlc-test`    | Generate and run build & test                                |
-| `/aidlc-status`  | Read-only workflow status                                    |
-| `/aidlc-resume`  | Resume an in-progress AI-DLC project                         |
-| `/aidlc-refine`  | Amend intent / units / design without losing state          |
-| `/aidlc-reflect` | Retrospective of the AI-DLC cycle                            |
+| `/aidlc:start`    | Start the AI-DLC workflow on a new intent                    |
+| `/aidlc:analyze` | Reverse-engineer an existing codebase (brownfield)           |
+| `/aidlc:plan`    | Generate or refresh the execution plan for approval          |
+| `/aidlc:build`   | Run the Construction phase (per-unit design + code gen)      |
+| `/aidlc:test`    | Generate and run build & test                                |
+| `/aidlc:status`  | Read-only workflow status                                    |
+| `/aidlc:resume`  | Resume an in-progress AI-DLC project                         |
+| `/aidlc:refine`  | Amend intent / units / design without losing state          |
+| `/aidlc:reflect` | Retrospective of the AI-DLC cycle                            |
 
 The commands reference the AI-DLC rules at
 `.aidlc/aidlc-rules/aws-aidlc-rules/core-workflow.md`, which `setup` installs for
