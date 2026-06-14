@@ -74,12 +74,12 @@ npx claudecode-aidlc@latest setup --copy-commands --global
    latest release is downloaded from awslabs/aidlc-workflows; if you are offline,
    a copy vendored in this plugin is used instead.
 2. With `--copy-commands`, also copies the nine command files into
-   `.claude/commands/` (or `~/.claude/commands/` with `--global`).
+   `.claude/commands/aidlc/` (or `~/.claude/commands/` with `--global`).
 
 ### Options
 
 ```bash
-npx claudecode-aidlc setup --copy-commands   # copy commands to .claude/commands
+npx claudecode-aidlc setup --copy-commands   # copy commands to .claude/commands/aidlc
 npx claudecode-aidlc setup --global          # with --copy-commands, use ~/.claude/commands
 npx claudecode-aidlc setup --force           # overwrite existing command files
 npx claudecode-aidlc setup --no-rules        # skip installing the rule bundle

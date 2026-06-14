@@ -147,7 +147,7 @@ async function main() {
   if (opts.rules) await installRules(rulesDest);
 
   console.log(
-    "\nDone. In Claude Code run /aidlc, /aidlc-plan, /aidlc-build, /aidlc-status, ..."
+    "\nDone. In Claude Code run /aidlc:start, /aidlc:plan, /aidlc:build, /aidlc:status, ..."
   );
   if (!opts.copyCommands) {
     console.log(

@@ -22,7 +22,7 @@ const CORE = "`.aidlc/aidlc-rules/aws-aidlc-rules/core-workflow.md`";
 
 const commands = [
   {
-    name: "aidlc",
+    name: "start",
     description: "Start the AI-DLC workflow on a new intent",
     frontmatter: ["argument-hint: [intent]"],
     body: `Treat this as a "Using AI-DLC, ..." message. Read and follow
@@ -34,7 +34,7 @@ interaction in \`aidlc-docs/audit.md\`.
 Intent: $ARGUMENTS`,
   },
   {
-    name: "aidlc-analyze",
+    name: "analyze",
     description: "Reverse-engineer an existing codebase (brownfield)",
     frontmatter: ["argument-hint: [optional scope]"],
     body: `Start AI-DLC in brownfield mode on this repository, following
@@ -45,7 +45,7 @@ explicit approval before proceeding and log to \`aidlc-docs/audit.md\`.
 Optional scope: $ARGUMENTS`,
   },
   {
-    name: "aidlc-plan",
+    name: "plan",
     description: "Generate or refresh the AI-DLC execution plan for approval",
     body: `Execute the Workflow Planning stage, following ${CORE}. Load prior
 context from \`aidlc-docs/\`, decide which stages to run and at what depth, and
@@ -53,7 +53,7 @@ present the plan (with validated Mermaid) for my approval. Do not proceed
 without confirmation.`,
   },
   {
-    name: "aidlc-build",
+    name: "build",
     description:
       "Run the Construction phase (per-unit design + code generation)",
     frontmatter: ["argument-hint: [optional target unit]", "context: fork"],
@@ -66,7 +66,7 @@ update checkboxes + audit.md in the SAME interaction.
 Target unit (optional): $ARGUMENTS`,
   },
   {
-    name: "aidlc-test",
+    name: "test",
     description: "Generate and run build & test (final Construction stage)",
     body: `Execute the Build and Test stage, following ${CORE}. Generate the
 instruction files under \`aidlc-docs/construction/build-and-test/\` and run the
@@ -76,7 +76,7 @@ Repo state:
 !\`git status --porcelain\``,
   },
   {
-    name: "aidlc-status",
+    name: "status",
     description: "AI-DLC workflow status (read-only, makes no changes)",
     frontmatter: ["allowed-tools: Read"],
     body: `Do NOT modify anything. Report: current phase and stage, last
@@ -84,7 +84,7 @@ completed step, next step, and which stages ran or were skipped, based on:
 @aidlc-docs/aidlc-state.md`,
   },
   {
-    name: "aidlc-resume",
+    name: "resume",
     description: "Resume an in-progress AI-DLC project",
     body: `Resume the workflow. Apply the rules in
 \`.aidlc/aidlc-rules/aws-aidlc-rule-details/common/session-continuity.md\`: read
@@ -95,7 +95,7 @@ Current state:
 @aidlc-docs/aidlc-state.md`,
   },
   {
-    name: "aidlc-refine",
+    name: "refine",
     description: "Amend intent / units / design without losing state",
     frontmatter: ["argument-hint: [change to apply]"],
     body: `I'm mid-way through the AI-DLC workflow. Apply the following change to
@@ -107,7 +107,7 @@ and do NOT restart already-approved stages. Log the change in
 Change: $ARGUMENTS`,
   },
   {
-    name: "aidlc-reflect",
+    name: "reflect",
     description: "Retrospective of the AI-DLC cycle",
     body: `Do NOT modify code. Analyze the cycle using \`aidlc-docs/audit.md\` and
 the artifacts in \`aidlc-docs/\`. Summarize: what was built, key decisions,
