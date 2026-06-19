@@ -119,11 +119,9 @@ through the slash commands and the rule bundle installed by `setup`.
 
 ## Author
 
-Built by **Jonathan González** at [Dynamic Devs](https://www.dynamicdevs.io) —
-jgonzalez@dynamicdevs.io.
-
-Maintained by **Mauricio De Juan** at [Dynamic Devs](https://www.dynamicdevs.io) —
-mdejuan@dynamicdevs.io.
+Built by **Jonathan González** (jgonzalez@dynamicdevs.io) and
+**Mauricio De Juan** (mdejuan@dynamicdevs.io) at
+[Dynamic Devs](https://www.dynamicdevs.io).
 
 ## Maintainer notes
 
